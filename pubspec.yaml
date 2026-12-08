@@ -1,0 +1,15 @@
+name: strike_zone
+description: لعبة باتل رويال وكلاش سكواد
+publish_to: 'none'
+version: 2.0.0+2
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.3
+
+flutter:
+  uses-material-design: true
